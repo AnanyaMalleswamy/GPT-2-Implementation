@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+
+# GPT-2 pretrained checkpoints
+gpt_2_/models/**/*.ckpt
+gpt_2_/models/**/*.data-*
+*.ckpt*
+*.data-*
